@@ -1,0 +1,26 @@
+{
+  "junctions": [
+    { "id": 0, "x": 0, "y": 0, "visited": true, "paths": ["N", "E", "S", "W"] },
+    { "id": 1, "x": 1, "y": 0, "visited": false, "paths": ["W", "E"] },
+    { "id": 2, "x": 2, "y": 0, "visited": false, "paths": ["W", "E", "S"] },
+    { "id": 3, "x": 0, "y": 1, "visited": false, "paths": ["N", "S", "E"] },
+    { "id": 4, "x": 1, "y": 1, "visited": false, "paths": ["N", "E", "S", "W"] },
+    { "id": 5, "x": 2, "y": 1, "visited": false, "paths": ["N", "W"] }
+  ],
+  "edges": [
+    { "from": 0, "to": 1, "direction": "E" },
+    { "from": 1, "to": 2, "direction": "E" },
+    { "from": 2, "to": 5, "direction": "S" },
+    { "from": 0, "to": 3, "direction": "S" },
+    { "from": 3, "to": 4, "direction": "E" },
+    { "from": 4, "to": 5, "direction": "E" },
+    { "from": 3, "to": 3, "direction": "S", "loop": true }
+  ],
+  "currentPosition": {
+    "x": 0,
+    "y": 0,
+    "facing": "N"
+  },
+  "pathHistory": [],
+  "optimizedPath": []
+}
